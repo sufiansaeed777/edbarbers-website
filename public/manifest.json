@@ -1,0 +1,28 @@
+{
+  "short_name": "Ed's Barbers",
+  "name": "Ed's Barbers - Best Barber Shop in Gravesend",
+  "description": "Traditional barbering in Gravesend, Kent. Walk-ins welcome for haircuts, beard trims and hot towel shaves.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/images/logo192.jpeg",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/images/logo512.jpeg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#123b4d",
+  "background_color": "#0f1419",
+  "categories": ["business", "lifestyle"],
+  "lang": "en-GB"
+}

@@ -1,0 +1,19 @@
+/* ========= BARBER‑POLE ========= */
+@keyframes pole-spin {
+    from { background-position: 0 0;   }
+    to   { background-position: 24px 0;}
+  }
+  
+  .barber-pole-bg {
+    /* classic red‑white‑blue spiral */
+    background-image: repeating-linear-gradient(
+      45deg,
+      #d7263d 0 6px,
+      #ffffff 6px 12px,
+      #195bff 12px 18px,
+      #ffffff 18px 24px
+    );
+    background-size: 24px 24px;
+    animation: pole-spin 1.4s linear infinite;
+  }
+  

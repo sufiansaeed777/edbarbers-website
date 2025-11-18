@@ -1,0 +1,27 @@
+export const services = [
+    { name: "Clipper All Over", price: 13 },
+    { name: "Gents Hair Cut", price: 15 },
+    { name: "Wash & Cut", price: 20 },
+    { name: "Hair Cut, Hot Towel Shave & Wash", price: 30 },
+    { name: "Hair Cut, Beard Trim & Shape up", price: 27 },
+    { name: "Gents Skin Fade", price: 18 },
+    { name: "Skin Fade with Beard Trim & Shape up", price: 30 },
+    { name: "Kids under 10 Skin Fade", price: 16 },
+    { name: "Clippers all over with beard trim & shape up", price: 24 },
+    { name: "Senior", price: 13 },
+    { name: "Kids under 10", price: 14 },
+    { name: "Hot Towel Shave", price: 17 },
+    { name: "Head Shave", price: 17 },
+    { name: "Beard wet shaves with Head shaves", price: 30 },
+    { name: "Beard Trim", price: 9 },
+    { name: "Beard Shape up", price: 9 },
+    { name: "Beard Trim & Shape up", price: 15 },
+    { name: "Beard Line with Cut Throat", price: 16 },
+    { name: "Hair Wash", price: 10 },
+    { name: "Eyebrows Threading", price: 7 },
+    { name: "Eyebrows shape up", price: 5 },
+    { name: "Full Face Threading", price: 10 },
+    { name: "Face masks", price: 10 },
+    { name: "Any Colours", price: 40 }
+  ];
+  

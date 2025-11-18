@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/shop-front.webp</image:loc>
+      <image:title>Ed's Barbers Shop Front on King Street Gravesend</image:title>
+      <image:caption>Professional barber shop established since 2014 in Gravesend town centre</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/ed_ownerr.webp</image:loc>
+      <image:title>Ed - Master Barber and Owner</image:title>
+      <image:caption>Ed, master barber with 18+ years experience in traditional and modern men's haircuts</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/services</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/location</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/gallery</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/ed_photo1.webp</image:loc>
+      <image:title>Professional Men's Haircut Example</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/ed_photo2.webp</image:loc>
+      <image:title>Modern Skin Fade Haircut</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/ed_photo3.webp</image:loc>
+      <image:title>Traditional Gentleman's Cut</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/about</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://edstraditionalbarbers.co.uk/images/ed1.webp</image:loc>
+      <image:title>Ed's Barbers Interior View</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/locations/northfleet</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://edstraditionalbarbers.co.uk/locations/chalk</loc>
+    <lastmod>2025-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
